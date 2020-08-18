@@ -9,10 +9,12 @@ La base de datos que se utilizará, está diseñada para un sistema de servicio 
 1. **Informe de pago**. Ahí se anotará los pagos que realizaran los clientes, el costo y la fecha. 
 1. **Plan**. Se registrará los distintos planes que hay, con sus respectivos costos y detalles  
 
-# **A cerca de las Paginas **
+***
+
+# **A cerca de las Paginas**
 Tendremos 5 paginas dinámicas:
-•	El primero es el registro de los nombres de los usuarios ya sea cliente o administrador. 
-•	El segundo es donde el administrador podrá manipular los datos de la tabla cliente como: insertar actualizar etc.
-•	El tercero es el registro de los servicios que serán utilizados por los respectivos clientes y también que planes va utilizar.
-•	El cuarto es cargar informe de los clientes que han pagado y la respectiva fecha.
-•	Quinto, el cliente podrá ver la información de su servicio y los planes que utiliza.
+1. 	El primero es el registro de los nombres de los usuarios ya sea cliente o administrador. 
+1. 	El segundo es donde el administrador podrá manipular los datos de la tabla cliente como: insertar actualizar etc.
+1. 	El tercero es el registro de los servicios que serán utilizados por los respectivos clientes y también que planes va utilizar.
+1. 	El cuarto es cargar informe de los clientes que han pagado y la respectiva fecha.
+1. 	Quinto, el cliente podrá ver la información de su servicio y los planes que utiliza.
