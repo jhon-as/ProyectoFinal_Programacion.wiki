@@ -23,3 +23,7 @@ Tendremos 5 paginas dinámicas:
 ***
 
 la pagina web http://jhonny.tonohost.com
+
+***
+1. administrador: 74318627  contraseña: hola
+1. uno de los cliente 74318628 contraseña 123
