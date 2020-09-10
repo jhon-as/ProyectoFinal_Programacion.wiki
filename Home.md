@@ -22,4 +22,4 @@ Tendremos 5 paginas dinámicas:
 
 ***
 
-la pagina web https://astuchao.000webhostapp.com/
+la pagina web http://jhonny.tonohost.com
