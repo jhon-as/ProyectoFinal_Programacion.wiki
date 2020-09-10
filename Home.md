@@ -18,3 +18,8 @@ Tendremos 5 paginas dinámicas:
 1. 	El tercero es el registro de los servicios que serán utilizados por los respectivos clientes y también que planes va utilizar.
 1. 	El cuarto es cargar informe de los clientes que han pagado y la respectiva fecha.
 1. 	Quinto, el cliente podrá ver la información de su servicio y los planes que utiliza.
+
+
+***
+
+https://astuchao.000webhostapp.com/
